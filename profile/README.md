@@ -1,6 +1,6 @@
-# Origin Labs
+# atopos
 
-The GitHub organisation of **atopos GmbH** – enterprise AI consulting and ventures, Wien.
+**atopos GmbH** – enterprise AI consulting and ventures, Wien.
 Company site: [atopos.io](https://atopos.io)
 
 Almost everything here is private, and stays that way: it is client work, built
