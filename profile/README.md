@@ -1,4 +1,4 @@
-# atopos
+# atopos.io
 
 **atopos GmbH** – enterprise AI consulting and ventures, Wien.
 Company site: [atopos.io](https://atopos.io)
