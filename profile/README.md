@@ -1,58 +1,38 @@
-# 🧪 Origin Labs: Incubating Innovation 🚀
+# Origin Labs
 
-[![Made with Passion](https://img.shields.io/badge/Made%20with-Passion-red.svg?style=flat-square)](https://github.com/tobias-polly)
+The GitHub organisation of **atopos GmbH** – enterprise AI consulting and ventures, Wien.
+Company site: [atopos.io](https://atopos.io)
 
----
+Almost everything here is private, and stays that way: it is client work, built
+inside the client's own boundary – their tenant, their network rules, in one
+case a sealed DMZ the data is not allowed to leave. What is public is this
+profile.
 
-**Welcome to Origin Labs!** We're a dynamic incubator dedicated to transforming groundbreaking ideas into powerful applications. Our mission is to explore, develop, and launch innovative solutions that push the boundaries of technology.
+## What the work looks like
 
-## ✨ What We Do
+Agent systems that run against the systems a company already has – SAP,
+Microsoft 365, the telephony platform, the document pile – rather than beside
+them. Reporting that assembles itself out of Datasphere. Loan documents read on
+arrival instead of retyped. Call records that survive the provider's thirteen
+months of retention.
 
-At Origin Labs, we specialize in:
+The first working slice is built against the real systems at our cost, and the
+decision to continue comes after it runs. Go-live is the middle of the
+engagement, not the end of it: the evals, the logs and the inputs nobody
+predicted are the part that decides whether a system is still running a year
+later.
 
-* **Ideation & Conceptualization:** Sparking and refining innovative concepts.
-* **Rapid Prototyping:** Quickly turning ideas into tangible prototypes.
-* **Full-Stack Development:** Building robust and scalable applications.
-* **Market Validation:** Ensuring our creations resonate with real-world needs.
-* **Strategic Launch:** Bringing impactful applications to market.
+## The stack, as actually used
 
-## 💡 Our Focus
+Python and FastAPI with LangGraph for the agents. TypeScript and Next.js at the
+front. Postgres and DuckDB for the data, Neo4j for the org-memory graph, MCP
+where a model needs a tool. SAP Datasphere and HANA, Azure AI Foundry,
+Microsoft Graph and Teams on the enterprise side. Terraform, Hetzner and
+Dokploy underneath, because the systems that keep working between engagements
+run on our own servers.
 
-We're passionate about exploring emerging technologies and developing applications in areas like:
+## Contact
 
-* **Artificial Intelligence & Machine Learning 🤖**
-* **Decentralized Technologies & Blockchain 🔗**
-* **Sustainable Solutions 🌿**
-* **User-Centric Applications 🧑‍💻**
-* **Creative Tools 🎨**
-
-## 🚀 Get Involved
-
-We're always looking for talented individuals and passionate collaborators to join our journey. Here's how you can get involved:
-
-* **Contribute Ideas:** Share your innovative concepts with us.
-* **Join Our Team:** Explore open positions and become part of our dynamic team.
-* **Partner with Us:** Collaborate on exciting projects and initiatives.
-* **Follow Our Progress:** Stay updated on our latest developments.
-
-## 🛠️ Technologies We Use
-
-We leverage a diverse range of cutting-edge technologies, including:
-
-* **Frontend:** React, Next.js
-* **Backend:** Node.js, Python (Django, Flask, FastAPI)
-* **Databases:** PostgreSQL, MongoDB, MySQL
-* **Cloud:** AWS, Google Cloud, Azure
-* **AI/ML:** TensorFlow, PyTorch, scikit-learn
-
-## 📬 Contact
-
-For inquiries, collaborations, or just to say hello, please reach out to us at:
-
-* **Email:** [team@origin-labs.co](mailto:your-email@originlabs.com)
-* **Website:** [www.origin-labs.co](www.originlabs.com)
-* **LinkedIn:** [linkedin.com/company/origin-labs](linkedin.com/company/originlabs)
-
----
-
-**Origin Labs: Where innovation takes flight.** 🌟
+- [atopos.io](https://atopos.io)
+- [tobias@atopos.io](mailto:tobias@atopos.io)
+- [linkedin.com/in/tobias-polly-9616a71b4](https://www.linkedin.com/in/tobias-polly-9616a71b4/)
