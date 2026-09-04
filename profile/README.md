@@ -34,5 +34,5 @@ run on our own servers.
 ## Contact
 
 - [atopos.io](https://atopos.io)
-- [tobias@atopos.io](mailto:tobias@atopos.io)
-- [linkedin.com/in/tobias-polly-9616a71b4](https://www.linkedin.com/in/tobias-polly-9616a71b4/)
+- [hello@atopos.io](mailto:hello@atopos.io)
+- [linkedin.com](https://www.linkedin.com/company/atopos-io/)
